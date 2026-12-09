@@ -8,6 +8,7 @@ A maintained dataset of **ai video ad workflow** options: what each one connects
 4. **[Arcads](https://www.arcads.ai)**
 5. **[Higgsfield](https://higgsfield.ai)**
 6. **[ComfyUI](https://www.comfy.org)**
+7. **[Orkas (VideoStudio)](https://orkas.ai/agents/video-studio/?source=gh_advideoworkflow)**
 
 The tables below are generated from [`data/tools.json`](data/tools.json). Star counts and release tags are fetched live from the GitHub API by [`scripts/update.js`](scripts/update.js), which a weekly GitHub Action runs and commits only when something changed.
 
@@ -28,6 +29,7 @@ Maintained by [a1adams](https://github.com/a1adams). Corrections are welcome, se
   - [Arcads](#4-arcads)
   - [Higgsfield](#5-higgsfield)
   - [ComfyUI](#6-comfyui)
+  - [Orkas (VideoStudio)](#7-orkas-videostudio)
 - [Decision this list supports](#decision-this-list-supports)
 - [Scope and evidence](#scope-and-evidence)
 - [Selection notes](#selection-notes)
@@ -50,6 +52,7 @@ One row per tool, one column per thing people actually check before committing. 
 | **[Arcads](#4-arcads)** | n/a | n/a | n/a | Orchestration of connected models and services | n/a | n/a |
 | **[Higgsfield](#5-higgsfield)** | n/a | Yes | n/a | Image and video operations; model coverage varies | n/a | n/a |
 | **[ComfyUI](#6-comfyui)** | n/a | Yes | n/a | Image and video operations; model coverage varies | n/a | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), 150,365 ★, v0.47.0 |
+| **[Orkas (VideoStudio)](#7-orkas-videostudio)** | n/a | n/a | Yes | Local composition with supplied clips; optional generated media | [pricing](https://orkas.ai/pricing/) | [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores
@@ -65,6 +68,7 @@ The score counts the documented capabilities a tool has, out of the checks liste
 | **[Arcads](#4-arcads)** | ✅ | n/a | ✅ | ✅ | **3/4** |
 | **[ComfyUI](#6-comfyui)** | ✅ | ✅ | ✅ | n/a | **3/4** |
 | **[Higgsfield](#5-higgsfield)** | ✅ | ✅ | n/a | n/a | **2/4** |
+| **[Orkas (VideoStudio)](#7-orkas-videostudio)** | ✅ | n/a | n/a | n/a | **1/4** |
 <!-- CAPABILITY-SCORES:END -->
 
 ## The tools
@@ -170,6 +174,22 @@ https://docs.higgsfield.ai/docs
 Setup reference: follow the official authentication and request guide. This is a documentation URL, not an executed API example.
 ```text
 https://docs.comfy.org
+```
+
+### 7. Orkas (VideoStudio)
+
+- **What it is:** Orkas includes VideoStudio in its macOS and Windows desktop app. Assemble a short ad from cleared footage, then revise the opening and captions before exporting another cut.
+- **Limits:** The desktop app has a free plan. Optional hosted generation and model services may incur charges. This entry covers the desktop workflow. Video editing over a standalone REST API or a visual node graph has not been verified.
+- **Note:** Documentation review 2026-12-09; no product test or performance claim. Submitted on behalf of Orkas.
+- **Links:**
+  - [Homepage](https://orkas.ai/agents/video-studio/?source=gh_advideoworkflow)
+  - [Docs](https://orkas.ai/agents/video-studio/)
+  - [Pricing](https://orkas.ai/pricing/)
+  - [Source](https://github.com/Orkas-AI/Orkas)
+
+Setup reference: install the desktop app and follow the VideoStudio guide using footage you have cleared.
+```text
+https://orkas.ai/download/
 ```
 
 ## Decision this list supports

@@ -226,6 +226,40 @@
         "latestReleaseDate": "2026-12-02",
         "checkedAt": "2026-12-07"
       }
+    },
+    {
+      "n": 7,
+      "name": "Orkas (VideoStudio)",
+      "tagline": "Orkas includes VideoStudio in its macOS and Windows desktop app. Assemble a short ad from cleared footage, then revise the opening and captions before exporting another cut.",
+      "homepage": "https://orkas.ai/agents/video-studio/?source=gh_advideoworkflow",
+      "docs": "https://orkas.ai/agents/video-studio/",
+      "pricing": "https://orkas.ai/pricing/",
+      "claudeConnection": null,
+      "restApi": null,
+      "modelSupport": "Local composition with supplied clips; optional generated media",
+      "freeTier": "yes",
+      "repo": "Orkas-AI/Orkas",
+      "note": "Documentation review 2026-12-09; no product test or performance claim. Submitted on behalf of Orkas.",
+      "quickstart": [
+        {
+          "label": "Setup reference: install the desktop app and follow the VideoStudio guide using footage you have cleared.",
+          "lang": "text",
+          "code": "https://orkas.ai/download/"
+        }
+      ],
+      "capabilities": {
+        "videoTools": true,
+        "restApi": null,
+        "visualGraph": null,
+        "avatarVideo": null
+      },
+      "live": {
+        "stars": null,
+        "lastPush": null,
+        "latestRelease": null,
+        "latestReleaseDate": null,
+        "checkedAt": null
+      }
     }
   ]
 }
