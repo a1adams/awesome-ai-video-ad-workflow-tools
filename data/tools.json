@@ -1,7 +1,7 @@
 {
   "keyword": "ai video ad workflow",
   "title": "AI video ad workflow tools: generation, presenters and production",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "videoTools",
@@ -220,11 +220,11 @@
         "avatarVideo": null
       },
       "live": {
-        "stars": 150365,
-        "lastPush": "2026-12-07T18:59:42Z",
-        "latestRelease": "v0.47.0",
-        "latestReleaseDate": "2026-12-02",
-        "checkedAt": "2026-12-07"
+        "stars": 151349,
+        "lastPush": "2026-12-15T01:52:15Z",
+        "latestRelease": "v0.49.0",
+        "latestReleaseDate": "2026-12-15",
+        "checkedAt": "2026-12-15"
       }
     }
   ]
