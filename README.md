@@ -50,6 +50,7 @@ One row per tool, one column per thing people actually check before committing. 
 | **[Arcads](#4-arcads)** | n/a | n/a | n/a | Orchestration of connected models and services | n/a | n/a |
 | **[Higgsfield](#5-higgsfield)** | n/a | Yes | n/a | Image and video operations; model coverage varies | n/a | n/a |
 | **[ComfyUI](#6-comfyui)** | n/a | Yes | n/a | Image and video operations; model coverage varies | n/a | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), 151,349 ★, v0.49.0 |
+| **[Ace Data Cloud Product Video API](#7-ace-data-cloud-product-video-api)** | Hosted Kling MCP through Ace Data Cloud; browser sign-in is documented | Yes | [check](https://docs.acedata.cloud/en/pricing/overview) | Kling product video with photos and a title | [pricing](https://docs.acedata.cloud/en/pricing/overview) | [AceDataCloud/KlingMCP](https://github.com/AceDataCloud/KlingMCP) |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores
@@ -65,6 +66,7 @@ The score counts the documented capabilities a tool has, out of the checks liste
 | **[Arcads](#4-arcads)** | ✅ | n/a | ✅ | ✅ | **3/4** |
 | **[ComfyUI](#6-comfyui)** | ✅ | ✅ | ✅ | n/a | **3/4** |
 | **[Higgsfield](#5-higgsfield)** | ✅ | ✅ | n/a | n/a | **2/4** |
+| **[Ace Data Cloud Product Video API](#7-ace-data-cloud-product-video-api)** | ✅ | ✅ | n/a | n/a | **2/4** |
 <!-- CAPABILITY-SCORES:END -->
 
 ## The tools
@@ -170,6 +172,22 @@ https://docs.higgsfield.ai/docs
 Setup reference: follow the official authentication and request guide. This is a documentation URL, not an executed API example.
 ```text
 https://docs.comfy.org
+```
+
+### 7. Ace Data Cloud Product Video API
+
+Creates a product-video draft from one to five product photos and a title. The REST API returns a task ID for asynchronous requests. A compatible assistant can use the hosted Kling MCP connector for the same product-video step.
+
+- **Limits:** Paid generation. Submit images you are authorized to use, then check whether the final clip preserves packaging, logos and claims before any publication.
+- **Documentation check:** 2026-12-21. The product-video and MCP connection guides were checked without running a paid generation job.
+- **Links:**
+  - [Product Video REST API](https://docs.acedata.cloud/en/guides/kling/kling_goods_studio)
+  - [Kling MCP setup and authentication](https://docs.acedata.cloud/en/mcp/kling)
+
+Hosted MCP connector URL:
+
+```text
+https://kling.mcp.acedata.cloud/mcp
 ```
 
 ## Decision this list supports

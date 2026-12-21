@@ -226,6 +226,40 @@
         "latestReleaseDate": "2026-12-15",
         "checkedAt": "2026-12-15"
       }
+    },
+    {
+      "n": 7,
+      "name": "Ace Data Cloud Product Video API",
+      "tagline": "Product images and copy to an asynchronous video job",
+      "homepage": "https://platform.acedata.cloud/",
+      "docs": "https://docs.acedata.cloud/en/guides/kling/kling_goods_studio",
+      "pricing": "https://docs.acedata.cloud/en/pricing/overview",
+      "claudeConnection": "Hosted Kling MCP through Ace Data Cloud; browser sign-in is documented",
+      "restApi": true,
+      "modelSupport": "Kling product video with photos and a title",
+      "freeTier": "unverified",
+      "repo": "AceDataCloud/KlingMCP",
+      "note": "Documentation review 2026-12-21. Uses metered generation. Product-video inputs use 1–5 product images and a title, and the application must retrieve asynchronous results before external review. No paid job was run for this listing.",
+      "quickstart": [
+        {
+          "label": "Connect the documented MCP endpoint to a supported assistant and follow the account sign-in steps in the integration guide.",
+          "lang": "text",
+          "code": "https://kling.mcp.acedata.cloud/mcp"
+        }
+      ],
+      "capabilities": {
+        "videoTools": true,
+        "restApi": true,
+        "visualGraph": null,
+        "avatarVideo": null
+      },
+      "live": {
+        "stars": null,
+        "lastPush": null,
+        "latestRelease": null,
+        "latestReleaseDate": null,
+        "checkedAt": null
+      }
     }
   ]
 }
